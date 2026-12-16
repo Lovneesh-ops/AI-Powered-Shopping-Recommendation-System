@@ -1,0 +1,3 @@
+The application uses `data/products.csv`, a catalogue of 15 sample products.
+Each record contains a product ID, name, category, description, price, and tags.
+The products cover Electronics, Books, Fitness, and Home.
