@@ -1,0 +1,16 @@
+product_id,name,category,description,price,tags
+P001,Wireless Bluetooth Headphones,Electronics,Over-ear headphones with wireless audio and noise reduction,79.99,wireless audio music headphones bluetooth
+P002,Portable Bluetooth Speaker,Electronics,Compact speaker for wireless music and outdoor listening,39.99,wireless audio music speaker bluetooth portable
+P003,Wireless Charging Pad,Electronics,Convenient wireless charger for compatible mobile devices,24.99,wireless charging phone electronics
+P004,Smart Fitness Watch,Electronics,"Tracks daily activity, heart rate and workout sessions",89.99,wearable fitness activity health smart
+P005,USB-C Laptop Hub,Electronics,Multiport adapter for laptops and connected devices,34.99,computer laptop usb productivity adapter
+P006,Stainless Steel Water Bottle,Home,Reusable insulated bottle for travel and everyday hydration,18.5,home reusable bottle hydration travel
+P007,Python Programming Basics,Books,Beginner guide to Python coding and programming concepts,29,book learning programming python coding
+P008,Machine Learning Handbook,Books,Introduction to machine learning algorithms and practical examples,42,book learning machine learning data algorithms
+P009,Mystery Novel Collection,Books,A collection of mystery and detective fiction stories,22,book fiction mystery reading novel
+P010,Resistance Training Bands,Fitness,Portable resistance bands for strength and home workouts,16.99,fitness exercise training strength workout
+P011,Yoga Exercise Mat,Fitness,"Non-slip mat for yoga, stretching and floor exercises",25,fitness exercise yoga training stretching
+P012,Running Sports Shoes,Fitness,Lightweight shoes designed for running and daily training,64.99,fitness running exercise training shoes
+P013,Desk Organiser,Home,Desktop storage organiser for stationery and accessories,14.99,home office desk organisation storage
+P014,LED Desk Lamp,Home,Adjustable LED lamp for reading and home office work,27.5,home office lighting reading desk
+P015,Digital Drawing Tablet,Electronics,Pen tablet for digital illustration and creative design,69,electronics drawing art design creative tablet
